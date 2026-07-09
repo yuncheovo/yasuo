@@ -1,0 +1,7 @@
+.venv/
+dist/
+build/
+__pycache__/
+# keep 自动压缩.spec for builds
+*.pyc
+debug.log
